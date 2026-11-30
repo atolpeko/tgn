@@ -11,6 +11,7 @@ Linux or macOS, with:
 - CLI11 ≥ 2.1.
 
 ```bash
+sudo pacman -S --needed base-devel cmake curl cli11            # Arch
 sudo dnf install gcc-c++ cmake libcurl-devel cli11-devel       # Fedora/RHEL
 sudo apt install g++ cmake libcurl4-openssl-dev libcli11-dev   # Debian/Ubuntu
 brew install cmake curl cli11                                  # macOS
